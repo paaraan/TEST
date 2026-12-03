@@ -1,5 +1,7 @@
 # for git test
 
+from power import power
+
 def add(x, y):
     return x + y
 
@@ -19,6 +21,8 @@ if __name__ == '__main__':
     num2 = float(input('Input 2nd number : '))
 
     print(f'{num1} + {num2} = {add(num1, num2)}')
+
+    print(f'{num1} ** {num2} = {power(num1, num2)}')
 
 
 
